@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+build/
+dist/
+nbproject/private/
+target/
+*.class
+*.jar
+.DS_Store
+EOF
